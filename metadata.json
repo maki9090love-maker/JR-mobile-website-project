@@ -1,0 +1,6 @@
+{
+  "name": "JR Mobile — Apple iPhone Store",
+  "description": "Shop genuine Apple iPhones in Ethiopia at JR Mobile. Explore iPhone 17, 16, 15, 14, and 13 series with warranty, fast delivery, and Telebirr, CBE, or Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
